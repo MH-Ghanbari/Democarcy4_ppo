@@ -1,5 +1,7 @@
 # Democracy 4 PPO Agent
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![Reinforcement Learning](https://img.shields.io/badge/Reinforcement%20Learning-PPO-1565C0) ![PyAutoGUI](https://img.shields.io/badge/GUI-PyAutoGUI-555555)
+
 An experimental reinforcement learning project that trains a game-playing agent for Democracy 4 using Proximal Policy Optimization (PPO).
 
 ## Approach
